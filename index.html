@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Attendants' Picture Book</title>
+<meta name="claude:search" content="A picture book styled as an old pink Microsoft Word window. Each page shows one word and a small drawing, and the message bar only accepts words from a short allowed list. Nostalgic, sad, pixel type, like a forgotten word processor document.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Jacquard+24&family=Reenie+Beanie&family=Covered+By+Your+Grace&display=swap">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="win" id="win">
+  <div class="decor" aria-hidden="true"><i class="blood b1"></i><i class="blood b2"></i></div><div class="doc"><div class="haze" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    <main class="book">
+      <section class="page left" aria-label="About this book">
+        <p>A small picture book made by Attendants to teach the Held the last 300 words left in the world.</p>
+        <p>Each page has one word and a simple drawing. The Attendants no longer understand human feelings, so the drawings are slightly literal. A "birthday" is an empty room with a lit cake.</p>
+        <p>You may answer in the bar below each page. Only the feelings that belong to the page are allowed.</p>
+        <div class="note" id="progress"></div><i class="online" aria-hidden="true"></i>
+      </section>
+      <section class="page" aria-label="Book page">
+        <div class="nav"><button id="prev" aria-label="Previous page"><i class="arr flip" aria-hidden="true"></i></button><button id="next" aria-label="Next page"><i class="arr" aria-hidden="true"></i></button></div>
+        <div class="art" id="art" role="img"></div>
+        <div class="word" id="word"></div>
+        <div class="feed" id="feed" aria-live="polite"></div>
+        <div class="bar">
+          <button id="send" aria-label="Send" type="button"><i class="arr" aria-hidden="true"></i></button>
+          <input id="msg" type="text" autocomplete="off" aria-label="Send message">
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="status" aria-hidden="true">
+    <span style="left:calc(30 * var(--s) * 1px)" id="st1">Page 1</span>
+    <span style="left:calc(185 * var(--s) * 1px)">Sec 1</span>
+    <span style="left:calc(355 * var(--s) * 1px)" id="st3">1/1</span>
+    <span style="left:calc(460 * var(--s) * 1px)">At 1"</span>
+    <span style="left:calc(600 * var(--s) * 1px)">Ln 1</span>
+    <span style="left:calc(700 * var(--s) * 1px)" id="st6">Col 1</span>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
